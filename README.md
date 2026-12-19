@@ -1,6 +1,6 @@
 # הסיפור של נחמן
 
-https://agmonp.github.io/nachman/
+https://nachman.agmonp.com/
 
 סיפורו של נחמן ענבל (נורברט קלינגר), מווינה 1922 לגבעתיים 1996.
 
